@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+venv/
+env/
+.conda/
+
+# Model files
+*.h5
+*.keras
+*.pkl
+
+# System files
+.DS_Store
+Thumbs.db
